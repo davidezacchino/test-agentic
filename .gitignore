@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+.vs/
+.env*
+*.local.json
+*.log
+*.key
+*.pem
+.opencode/
+opencode.json*
