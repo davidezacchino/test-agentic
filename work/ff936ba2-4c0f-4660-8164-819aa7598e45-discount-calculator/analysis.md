@@ -1,0 +1,1 @@
+La richiesta rientra nella correzione prevista per DiscountCalculator nella fixture .NET Framework 4.8.
