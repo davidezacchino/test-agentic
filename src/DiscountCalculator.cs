@@ -6,8 +6,18 @@ namespace LegacyPoc
     {
         public static decimal Apply(decimal amount, decimal percent)
         {
-            // TODO: implement discount rules.
-            return amount;
+            if (amount < 0m)
+            {
+                throw new ArgumentOutOfRangeException(nameof(amount));
+            }
+
+            if (percent < 0m || percent > 100m)
+            {
+                throw new ArgumentOutOfRangeException(nameof(percent));
+            }
+
+            decimal discountedAmount = amount * ((100m - percent) / 100m);
+            return Math.Round(discountedAmount, 2, MidpointRounding.AwayFromZero);
         }
     }
 }
