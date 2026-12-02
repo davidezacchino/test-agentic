@@ -1,0 +1,1 @@
+La richiesta rientra nel perimetro della correzione della fixture .NET Framework 4.8.
